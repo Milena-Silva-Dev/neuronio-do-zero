@@ -120,7 +120,7 @@ neuronio-do-zero/
 ## Como rodar
 
 ```bash
-git clone https://github.com/SEU_USUARIO/neuronio-do-zero.git
+git clone https://github.com/Milena-Silva-Dev/neuronio-do-zero.git
 cd neuronio-do-zero
 python -m venv .venv && source .venv/bin/activate   # opcional
 pip install -r requirements.txt
@@ -186,20 +186,6 @@ A suíte (32 testes) verifica, entre outras coisas: derivadas das ativações co
 numéricas, **gradient checking** do backprop (binário e softmax), que o MLP resolve o XOR e o
 neurônio único não, que cada otimizador reduz a loss, que o L2 encolhe os pesos e que o dropout
 só atua no treino.
-
-## Próximos passos
-
-- [x] Mini-batch e embaralhamento dos dados
-- [x] Otimizadores (Momentum, Adam)
-- [x] Regularização L2
-- [x] Classificação multiclasse com softmax (dígitos 8x8)
-- [x] GIF animado do treinamento
-- [x] Dropout
-- [x] Notebooks Jupyter explicativos
-- [x] Testes automatizados (pytest)
-- [ ] Early stopping e conjunto de validação
-- [ ] Batch normalization
-- [ ] Comparar com a mesma rede em PyTorch
 
 ## Licença
 
