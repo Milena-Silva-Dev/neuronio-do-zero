@@ -1,0 +1,3 @@
+numpy
+matplotlib
+scikit-learn   # usado apenas para gerar/dividir datasets
